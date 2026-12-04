@@ -1,5 +1,11 @@
 # Changelog
 
+## 58.1.1
+
+### Patch Changes
+
+- [Web] Fix `Host` with `matchContents` ignoring its parent's `alignItems`, and `matchContents={{ vertical: true }}` shrinking the width of the `Host`. Each matched axis now fits its content, and the parent controls the alignment, as on iOS and Android. ([#54872](https://github.com/expo/expo/pull/54872) by [@expo-bot](https://github.com/expo-bot))
+
 ## 58.1.0
 
 ### Minor Changes
